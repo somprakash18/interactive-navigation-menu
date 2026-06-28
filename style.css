@@ -1,0 +1,81 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation Bar */
+#navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #333;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    transition: 0.3s;
+    z-index: 1000;
+}
+
+/* Navbar on Scroll */
+#navbar.scrolled {
+    background-color: #007bff;
+    padding: 15px 50px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+/* Logo */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Navigation Links */
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.nav-links a:hover {
+    background-color: white;
+    color: #333;
+    border-radius: 5px;
+}
+
+/* Sections */
+section {
+    height: 100vh;
+    padding-top: 100px;
+    text-align: center;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#home { background: #f4f4f4; }
+#about { background: #ddd; }
+#services { background: #ccc; }
+#portfolio { background: #bbb; }
+#contact { background: #aaa; }
